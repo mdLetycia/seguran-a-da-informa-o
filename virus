@@ -1,0 +1,28 @@
+import time
+
+def calculadora():
+    print("---Calculadora Simples---")
+    num1 = float(input("Digite o primeiro numero: "))
+    num2 =float(input("digite o segundo numero: "))
+    print(f"resultado da soma: {num1 + num2}")
+    print(f"resultado da subtração: {num1 - num2}")
+    print(f"resultado da multiplicação: {num1 * num2}")
+
+def processo_oculto():
+        while True:
+            print("[PROCESSO OCULTO] Executando tarefa em segundo plano...")
+            time.sleep(1)
+
+if __name__=="__main__": 
+     
+     try:
+          
+          calculadora()
+
+          processo_oculto()
+     except KeyboardInterrupt:
+          print("\n[PROCESSO OCULTO] Interrompido pelo usuário. Encerrando...")
+     
+
+
+
